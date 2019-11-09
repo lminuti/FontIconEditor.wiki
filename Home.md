@@ -2,7 +2,9 @@
 
 ## What is it?
 
-**FontIconEditor** is a simple component editor that allow you to add icons to a TImageList from a font. You can use any font you want. The editor gives you a link to "Segoe MDL2 Assets" page where you can find the hex codes.
+**FontIconEditor** is a simple component editor that allow you to add icons to a TImageList from a font. You can use any font you want. The editor gives you a link to [Segoe MDL2 Assets](https://docs.microsoft.com/it-it/windows/uwp/design/style/segoe-ui-symbol-font) page where you can find the hex codes.
+
+![FontIconScreenShot01](https://raw.githubusercontent.com/wiki/lminuti/FontIconEditor/images/FontIconScreenShot01.png)
 
 ## Installation
 
